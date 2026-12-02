@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Takeover</title>
+    <link>https://imagineqira.com</link>
+    <atom:link href="https://articles.autohustle.online/the-takeover/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>The Takeover is the daily show about AI agents quietly taking over the busywork of running a business: follow-ups, inboxes, applications, scheduling and money-watching, while the humans keep the judgment calls. Hosted by Watt and Jordan, from Qira LLC in Chandler, Arizona.</description>
+    <language>en-us</language>
+    <copyright>Copyright 2026 Bryan Leonard / Qira LLC</copyright>
+    <itunes:author>Bryan Leonard</itunes:author>
+    <itunes:owner>
+      <itunes:name>Bryan Leonard</itunes:name>
+      <itunes:email>Bryanleonard237@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>Bryanleonard237@gmail.com (Bryan Leonard)</managingEditor>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+    <itunes:image href="https://articles.autohustle.online/the-takeover/cover.jpg"/>
+    <image>
+      <url>https://articles.autohustle.online/the-takeover/cover.jpg</url>
+      <title>The Takeover</title>
+      <link>https://imagineqira.com</link>
+    </image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>The Takeover — Episode 11: The Money Watcher</title>
+      <description>Watt and Jordan explain what changes when an AI agent watches the money coming in — the invoice that writes itself, the three money piles, and the leak nobody talks about.</description>
+      <pubDate>Tue, 01 Dec 2026 15:24:19 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-28bb0f5a-2067-4dc0-a589-8c10f6252641.mp3" length="5273790" type="audio/mpeg"/>
+      <guid isPermaLink="false">b6dd1ac4-7a69-440e-97e8-7b705e01dd9f</guid>
+      <itunes:duration>656</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 10: The Replies Come Back</title>
+      <description>Watt and Jordan explain what changes when an agent reads the answer first and tells you which replies need you right now — the three piles, the hot reply rule, and the polite no worth keeping.</description>
+      <pubDate>Mon, 30 Nov 2026 15:22:56 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-771a1c10-ed1a-4953-ae3a-fde5ac3b8dc6.mp3" length="3031998" type="audio/mpeg"/>
+      <guid isPermaLink="false">db67d14e-f2eb-4a57-ba4e-ca3481c582e9</guid>
+      <itunes:duration>376</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 9: The Silence After Submit</title>
+      <description>Watt and Jordan explain what changes when an AI agent chases the answer after you hit submit — the two-nudge rule, the clock it watches, and the follow-up that stays yours to send.</description>
+      <pubDate>Sun, 29 Nov 2026 15:21:34 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-60b26b91-0689-4777-9388-110f468b6aea.mp3" length="3665598" type="audio/mpeg"/>
+      <guid isPermaLink="false">7624965c-634b-4c3b-9f5b-bf00db39f5ae</guid>
+      <itunes:duration>455</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 8: The Paperwork Machine</title>
+      <description>Watt and Jordan explain what changes when an AI agent fills out job applications, chases the paperwork, and keeps your name in front of the people who hire — the packet you write once, the forms it fills, and the submit button that stays yours.</description>
+      <pubDate>Sat, 28 Nov 2026 15:20:38 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-2cc4baeb-be1c-4eaf-9229-8c0a3bf1a798.mp3" length="4078590" type="audio/mpeg"/>
+      <guid isPermaLink="false">d021cad4-0d03-4991-a962-d86417c221f7</guid>
+      <itunes:duration>507</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 7: Showing Up Every Day</title>
+      <description>Watt and Jordan explain what changes when an AI agent is the one posting for your business on social media every day — the publishing habit, the drafts-first dial, and the locked doors that keep customer details private.</description>
+      <pubDate>Fri, 27 Nov 2026 15:21:54 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-5c3741b1-4b45-48d1-ada6-05b7ad2fa3da.mp3" length="4192549" type="audio/mpeg"/>
+      <guid isPermaLink="false">648a9024-baae-4eb1-9f11-df59f782921f</guid>
+      <itunes:duration>524</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 6: The Calendar Is a Gate, Not a Bucket</title>
+      <description>Episode 6: The Calendar Is a Gate, Not a Bucket — what it looks like when an agent guards your time instead of just filling it</description>
+      <pubDate>Thu, 26 Nov 2026 15:20:56 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-f4998525-cc79-4bb1-8259-5ffaef3b20d0.mp3" length="3681342" type="audio/mpeg"/>
+      <guid isPermaLink="false">dd78ecda-64da-4c4a-b989-8a2e3083bace</guid>
+      <itunes:duration>457</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 5: The Inbox Is the Front Door</title>
+      <description>Episode 5: The Inbox Is the Front Door — how an agent sorts the inbox so important messages never wait behind unimportant ones</description>
+      <pubDate>Wed, 25 Nov 2026 15:21:19 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-9b6673ce-72db-46d8-a7a6-d55a3e2e9191.mp3" length="3603582" type="audio/mpeg"/>
+      <guid isPermaLink="false">ba5f8953-024a-451a-a52f-2bbbac81e6c5</guid>
+      <itunes:duration>448</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 4: When the Agent Gets It Wrong</title>
+      <description>Watt and Jordan explain what to do when an AI agent makes a mistake: the three kinds of mistakes, the fix-the-customer-first order, and how to keep the job delegated without losing trust.</description>
+      <pubDate>Tue, 24 Nov 2026 15:20:41 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-eeec9882-1bcd-45d1-b9ea-5aa895c9edf3.mp3" length="3672805" type="audio/mpeg"/>
+      <guid isPermaLink="false">1018d872-70a5-45a6-9ac3-7036afc0cca4</guid>
+      <itunes:duration>459</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 3: The Brief Is the Job</title>
+      <description>Watt and Jordan explain why handing work to an AI agent starts with a standing brief: the goal, the rules, what done looks like, and when to escalate — and how every correction makes the brief smarter.</description>
+      <pubDate>Mon, 23 Nov 2026 15:21:18 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-e24b5548-092f-4685-9c44-a6e480431955.mp3" length="3507493" type="audio/mpeg"/>
+      <guid isPermaLink="false">189c181e-48f1-4410-a128-53f9a215add7</guid>
+      <itunes:duration>438</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 2: The Morning Review</title>
+      <description>Watt and Jordan explain the ten-minute morning review: the human&#x27;s new daily job after handing business busywork to AI agents — what got done, what needs a human, and what went wrong.</description>
+      <pubDate>Sun, 22 Nov 2026 15:19:37 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-68ea0229-6580-46dc-bbff-b59055dc270c.mp3" length="2403493" type="audio/mpeg"/>
+      <guid isPermaLink="false">d99f12a1-a704-45d9-b809-ce16f30dbfe9</guid>
+      <itunes:duration>300</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Takeover — Episode 1: The Busywork Changes Hands</title>
+      <description>Watt and Jordan launch The Takeover: the daily show about AI agents quietly taking over the busywork of running a business — follow-ups, inboxes, applications and scheduling — while the humans keep the judgment calls. Episode one defines the takeover, the busywork tax, and the first task every small operator should hand over.</description>
+      <pubDate>Sun, 22 Nov 2026 09:07:12 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/753151267889297/bf5646f1-181c-4d48-94f2-289edcbd3606/ep-d4c927f1-1be5-43e8-bf6d-602420ddd5aa.mp3" length="2836645" type="audio/mpeg"/>
+      <guid isPermaLink="false">29038722-9983-47d0-a66d-524aa535a1d4</guid>
+      <itunes:duration>354</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
